@@ -4,7 +4,7 @@
 # Hugging Face does not publish a container image for the CLI, so this repository only
 # tracks upstream releases and packages them. It adds no functionality of its own.
 # Dependabot tracks both the supported stable Python release and its base digest.
-FROM python:3.15.1-slim@sha256:533b0b2f9b5d46fd097091cf826f27902f1d6c3bca714b6dc74551356aa97a51
+FROM python:3.15.3-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 # Deliberately no default. The version is NOT stored in this repository: CI resolves the
 # latest release from the PyPI JSON API and passes it in. That is why there is nothing here
